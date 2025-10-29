@@ -1,0 +1,676 @@
+Start Puzzle state has been added to OPEN list
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Initial :
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Goal :
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+Exploring current state to get next successors
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Right Successor
+2 0 3 
+1 4 6 
+7 5 8 
+F = 6 G = 0 H = 6 
+
+Down Successor
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Exploring current state to get next successors
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+The successor state has been explored
+0 2 3 
+1 4 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Right Successor
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+Down Successor
+1 2 3 
+7 4 6 
+0 5 8 
+F = 5 G = 0 H = 5 
+
+Exploring current state to get next successors
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+The successor state has been explored
+1 2 3 
+0 4 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Up Successor
+1 0 3 
+4 2 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Right Successor
+1 2 3 
+4 6 0 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Down Successor
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+Exploring current state to get next successors
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+Left Successor
+1 2 3 
+4 5 6 
+0 7 8 
+F = 3 G = 0 H = 3 
+
+The successor state has been explored
+1 2 3 
+4 0 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Right Successor
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+Current state is the goal state. Building the path to goal
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+A Star found the goal state and solution
+Number of ITERATION = 5
+>> THE SOLUTION IS : <<
+
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+Start Puzzle state has been added to OPEN list
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Initial :
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Goal :
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+Exploring current state to get next successors
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Right Successor
+2 0 3 
+1 4 6 
+7 5 8 
+F = 6 G = 0 H = 6 
+
+Down Successor
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Exploring current state to get next successors
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+The successor state has been explored
+0 2 3 
+1 4 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Right Successor
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+Down Successor
+1 2 3 
+7 4 6 
+0 5 8 
+F = 5 G = 0 H = 5 
+
+Exploring current state to get next successors
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+The successor state has been explored
+1 2 3 
+0 4 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Up Successor
+1 0 3 
+4 2 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Right Successor
+1 2 3 
+4 6 0 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Down Successor
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+Exploring current state to get next successors
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+Left Successor
+1 2 3 
+4 5 6 
+0 7 8 
+F = 3 G = 0 H = 3 
+
+The successor state has been explored
+1 2 3 
+4 0 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Right Successor
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+Current state is the goal state. Building the path to goal
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+A Star found the goal state and solution
+Number of ITERATION = 5
+>> THE SOLUTION IS : <<
+
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+Start Puzzle state has been added to OPEN list
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Initial :
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Goal :
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+Exploring current state to get next successors
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Right Successor
+2 0 3 
+1 4 6 
+7 5 8 
+F = 6 G = 0 H = 6 
+
+Down Successor
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Exploring current state to get next successors
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+The successor state has been explored
+0 2 3 
+1 4 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Right Successor
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+Down Successor
+1 2 3 
+7 4 6 
+0 5 8 
+F = 5 G = 0 H = 5 
+
+Exploring current state to get next successors
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+The successor state has been explored
+1 2 3 
+0 4 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Up Successor
+1 0 3 
+4 2 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Right Successor
+1 2 3 
+4 6 0 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Down Successor
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+Exploring current state to get next successors
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+Left Successor
+1 2 3 
+4 5 6 
+0 7 8 
+F = 3 G = 0 H = 3 
+
+The successor state has been explored
+1 2 3 
+4 0 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Right Successor
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+Current state is the goal state. Building the path to goal
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+A Star found the goal state and solution
+Number of ITERATION = 5
+>> THE SOLUTION IS : <<
+
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+Start Puzzle state has been added to OPEN list
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Initial :
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Goal :
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+Exploring current state to get next successors
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+Right Successor
+2 0 3 
+1 4 6 
+7 5 8 
+F = 6 G = 0 H = 6 
+
+Down Successor
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Exploring current state to get next successors
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+The successor state has been explored
+0 2 3 
+1 4 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Right Successor
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+Down Successor
+1 2 3 
+7 4 6 
+0 5 8 
+F = 5 G = 0 H = 5 
+
+Exploring current state to get next successors
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+The successor state has been explored
+1 2 3 
+0 4 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Up Successor
+1 0 3 
+4 2 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Right Successor
+1 2 3 
+4 6 0 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+Down Successor
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+Exploring current state to get next successors
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+Left Successor
+1 2 3 
+4 5 6 
+0 7 8 
+F = 3 G = 0 H = 3 
+
+The successor state has been explored
+1 2 3 
+4 0 6 
+7 5 8 
+F = 0 G = 0 H = 0 
+
+Right Successor
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+Current state is the goal state. Building the path to goal
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+A Star found the goal state and solution
+Number of ITERATION = 5
+>> THE SOLUTION IS : <<
+
+0 2 3 
+1 4 6 
+7 5 8 
+F = 5 G = 0 H = 5 
+
+1 2 3 
+0 4 6 
+7 5 8 
+F = 4 G = 0 H = 4 
+
+1 2 3 
+4 0 6 
+7 5 8 
+F = 3 G = 0 H = 3 
+
+1 2 3 
+4 5 6 
+7 0 8 
+F = 2 G = 0 H = 2 
+
+1 2 3 
+4 5 6 
+7 8 0 
+F = 0 G = 0 H = 0 
+
